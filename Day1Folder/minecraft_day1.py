@@ -39,6 +39,7 @@ player.on_chat("up", Up)
 player.on_chat("dw", Down)
 player.on_chat("tl", TurnLeft)
 player.on_chat("tr", TurnRight)
+player.on_chat("obs", ObstacleCourse)
 
 def ObstacleCourse():
     agent.move(FORWARD, 4)
@@ -51,7 +52,5 @@ def ObstacleCourse():
     for i in range(3):
         agent.move(FORWARD,1)
         agent.move(DOWN,1)
-
-player.on_chat("obs", ObstacleCourse)
 
 ################## On Chat Commands Section #####################
