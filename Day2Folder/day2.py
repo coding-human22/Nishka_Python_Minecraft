@@ -11,21 +11,21 @@
 ########################################################################
 # Task 2:
 
-name = "Nishka"
+# name = "Nishka"
 
 # for letter in name:
 #      print(letter)
 
-for letter in name:
-    if letter.lower() in "aeiou":
-        print("Give me an " + letter + "!")
-    else:
-        print("Give me a " + letter + "!")
+# for letter in name:
+#     if letter.lower() in "aeiou":
+#         print("Give me an " + letter + "!")
+#     else:
+#         print("Give me a " + letter + "!")
 
-print()
-print("Who is the best??!?")
-print()
-print("NISHKA!!")
+# print()
+# print("Who is the best??!?")
+# print()
+# print("NISHKA!!")
 ########################################################################
 # Task 3:
 
