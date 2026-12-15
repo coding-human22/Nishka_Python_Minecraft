@@ -4,13 +4,13 @@ print("hello from day2")
 
 ########################################################################
 # Task 1:
-print("Welcome back to day 2!")
+for i in range(100):
+    print("Welcome back to day 2!")
 
 
 ########################################################################
 # Task 2:
-for i in range(100):
-    print("I will not sling mud at my friends.")
+
 
 
 ########################################################################
