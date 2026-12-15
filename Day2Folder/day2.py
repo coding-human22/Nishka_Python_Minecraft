@@ -13,7 +13,8 @@ for i in range(100):
 
 name = "Nishka"
 
-
+for letter in name:
+    print
 ########################################################################
 # Task 3:
 
