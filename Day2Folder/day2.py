@@ -51,3 +51,7 @@
 ########################################################################
 # Additional exercises:
 floors = input()
+floors = int(floors)
+
+for i in range(floors):
+    
