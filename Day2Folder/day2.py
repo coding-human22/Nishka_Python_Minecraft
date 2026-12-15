@@ -53,7 +53,7 @@
 floors = input()
 floors = int(floors)
 
-for i in range(1, floors + 1):
+for i in range(1, floors + 1, 15):
     print(i)
 
 print("Reached top floor.")
