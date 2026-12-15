@@ -13,7 +13,7 @@
 
 name = "Nishka"
 
-for letter in name():
+for letter in name:
     print(letter)
 ########################################################################
 # Task 3:
