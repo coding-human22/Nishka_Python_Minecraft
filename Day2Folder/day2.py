@@ -9,14 +9,14 @@
 
 
 ########################################################################
-# Task 2:
+# # Task 2:
 
-# name = "Nishka"
+# # name = "Nishka"
 
-# for letter in name:
-#     print(letter)
+# # for letter in name:
+# #     print(letter)
 
-print
+# print
 ########################################################################
 # Task 3:
 
