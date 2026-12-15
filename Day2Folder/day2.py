@@ -50,4 +50,4 @@
 
 ########################################################################
 # Additional exercises:
-floors = int(input()
+floors = input()
