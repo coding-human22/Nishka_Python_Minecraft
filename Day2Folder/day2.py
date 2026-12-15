@@ -17,7 +17,7 @@ name = "Nishka"
 #      print(letter)
 
 for letter in name:
-      print(letter)
+      print("Give me a "
 
 ########################################################################
 # Task 3:
