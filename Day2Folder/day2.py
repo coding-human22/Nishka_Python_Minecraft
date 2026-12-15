@@ -56,3 +56,4 @@ floors = int(floors)
 for i in range(floors):
     print(i)
 
+print()
