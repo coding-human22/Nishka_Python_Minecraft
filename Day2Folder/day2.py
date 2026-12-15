@@ -50,9 +50,9 @@
 
 ########################################################################
 # Additional exercises:
-floors = int(input())
+# floors = int(input())
 
-for i in range(1, floors + 1):
-    print(i)
+# for i in range(1, floors + 1):
+#     print(i)
 
-print("Reached top floor.")
+# print("Reached top floor.")
