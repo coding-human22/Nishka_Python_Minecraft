@@ -18,6 +18,7 @@ name = "Nishka"
 
 for letter in name:
       print("Give me a " + letter + "!" )
+if 
 
 print()
 print("Who is the best??!?")
