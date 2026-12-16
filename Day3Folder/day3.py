@@ -52,16 +52,5 @@ print(name, "bought "+ pens, "pens" )
 for i in range(5):
     input(item)
 
-shopping_list = []
 
-for i in range(5):
-    item = input("Enter item name: ")
-    price = float(input("Enter item price: $"))
-
-    shopping_list.append((item, price))
-
-print("\nShopping List:")
-
-for item, price in shopping_list:
-    print(f"{item} = ${price:.2f}")
 
