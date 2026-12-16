@@ -49,11 +49,7 @@
 
 ########################################################################
 # Additional exercises:
-print("Shopping List:")
 
-for i in range(5):
-    item = input("Enter item and price: ")
-    print(item)
 
 
 
