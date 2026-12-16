@@ -59,3 +59,23 @@ print (float(num1/num2))
 #     item = input("Enter item name: ")
 #     price = input("Enter price: ")
 #     print(item + ": $" + str(price))
+
+num1 = int(input("Number 1: "))
+num2 = int(input("Number 2: "))
+
+operation = input("Choose an operation (+, -, *, /): ")
+
+if operation == "+":
+    print(num1 + num2)
+
+elif operation == "-":
+    print(num1 - num2)
+
+elif operation == "*":
+    print(num1 * num2)
+
+elif operation == "/":
+    print(float(num1 / num2))
+
+else:
+    print("Invalid operation!")
