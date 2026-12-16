@@ -15,7 +15,7 @@
 name = input("Name: ")
 pens = str(input("No. of pens: "))
 
-print(name, "bought ", pens, "pens" )
+print(name, "bought "+ "pen, "pens" )
 
 ########################################################################
 # Task 3:
