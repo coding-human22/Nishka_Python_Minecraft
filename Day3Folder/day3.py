@@ -53,13 +53,5 @@ shopping_list = []
 
 for i in range(5):
     item = input("Enter item name: ")
-    price = input("Enter price: $")
-
-    shopping_list.append((item, price))
-
-print("\nShopping List:")
-
-for item, price in shopping_list:
-    print(f"{item}: ${price}")
-
+    price = input("Enter price: ")
 
