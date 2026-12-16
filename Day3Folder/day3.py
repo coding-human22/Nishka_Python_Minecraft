@@ -50,4 +50,7 @@ print(name, "bought "+ pens, "pens" )
 ########################################################################
 # Additional exercises:
 for i in range(5):
-    input()
+    input(item)
+
+
+
