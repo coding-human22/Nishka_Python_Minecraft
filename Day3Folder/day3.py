@@ -16,7 +16,7 @@ name = input("Name: ")
 pens = str(input("No. of pens: "))
 
 print(name, "bought "+ pens, "pens" )
-    
+
 ########################################################################
 # Task 3:
 
@@ -49,3 +49,5 @@ print(name, "bought "+ pens, "pens" )
 
 ########################################################################
 # Additional exercises:
+for i in range(5):
+    input()
