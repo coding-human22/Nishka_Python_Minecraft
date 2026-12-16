@@ -54,4 +54,4 @@ shopping_list = []
 for i in range(5):
     item = input("Enter item name: ")
     price = input("Enter price: ")
-    print(item + ":")
+    print(item + ": $" + str(price))
