@@ -19,13 +19,13 @@
 
 ########################################################################
 # Task 3:
-num1 = int(input("Number 1: "))
-num2 = int(input("Number 2: "))
+# num1 = int(input("Number 1: "))
+# num2 = int(input("Number 2: "))
 
-print(num1 + num2)
-print(num1 - num2)
-print(num1 * num2)
-print (float(num1/num2))
+# print(num1 + num2)
+# print(num1 - num2)
+# print(num1 * num2)
+# print (float(num1/num2))
 ########################################################################
 # Task 4:
 
