@@ -12,10 +12,10 @@
 
 ########################################################################
 # Task 2:
-name = input("Name: ")
-pens = str(input("No. of pens: "))
+# name = input("Name: ")
+# pens = str(input("No. of pens: "))
 
-print(name, "bought "+ pens, "pens" )
+# print(name, "bought "+ pens, "pens" )
 
 ########################################################################
 # Task 3:
