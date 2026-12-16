@@ -49,8 +49,16 @@ print(name, "bought "+ pens, "pens" )
 
 ########################################################################
 # Additional exercises:
+shopping_list = []
+
 for i in range(5):
-    input(item)
+    item = input("Enter item and price: ")
+    shopping_list.append(item)
+
+print("Shopping List:")
+
+for item in shopping_list:
+    print(item)
 
 
 
